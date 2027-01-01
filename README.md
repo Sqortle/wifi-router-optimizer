@@ -2,6 +2,8 @@
 
 Finds the best position for a Wi-Fi router in a house. Group project for a numerical methods course, written as a Jupyter notebook in Turkish.
 
+> **Note:** This is the early course version, not the code used in our paper. The GPU-based work that came later is described in [Smart Adaptive Zoom Algorithm and GPU Hybrid Optimization of Wi-Fi Signal Propagation in Complex Indoor Environments](https://doi.org/10.54365/adyumbd.1903112) and its code is not included here.
+
 ## How it works
 
 The notebook models a house with rooms, walls and furniture, calculates the signal level across the floor plan, and searches for the router position with the best coverage.
